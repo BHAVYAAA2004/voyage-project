@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoyageAI - Your Personal Travel Assistant</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to your new stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+        <a href="#home" class="logo">VoyageAI</a>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#planner">AI Planner</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <!-- Updated Links -->
+                <li><a href="login.html" class="btn btn-secondary">Log In</a></li>
+                <li><a href="signup.html" class="btn btn-primary">Sign Up</a></li>
+            </ul>
+        </nav>
+        <i class="fa-solid fa-bars hamburger" id="hamburger-btn"></i>
+    </header>
+
+    <main>
+        <!-- ===== HERO SECTION (Home) ===== -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>VOYAGE: AI Assistant That Travels with You</h1>
+                <p>
+                    Meet Voyage—your AI-powered travel companion. From check-in to check-wow,
+                    it curates journeys that feel personal, seamless, and unforgettable. Travel smart. Feel seen. Go Voyage.
+                </p>
+                <!-- This button now links to signup.html -->
+                <a href="signup.html" class="btn hero-btn">Start Your Journey</a>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <span class="feature-icon">🎯</span>
+                        <span>Personalized Planning</span>
+                    </div>
+                    <div class="hero-feature">
+                        <span class="feature-icon">💰</span>
+                        <span>Smart Budgeting</span>
+                    </div>
+                    <div class="hero-feature">
+                        <span class="feature-icon">🛡️</span>
+                        <span>Real-time Safety</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURES SECTION ===== -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Revolutionary Travel Features</h2>
+                <div class="feature-grid">
+                    <div class="card">
+                        <h3>💰 On-the-Go Finance Tracker</h3>
+                        <p>Track and manage travel expenses in real-time with dynamic budgeting and overspending alerts.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🛡️ Real-Time Safety Monitoring</h3>
+                        <p>Stay protected with continuous monitoring of safety advisories, local disruptions, and instant notifications.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🎯 AI-Powered Personalization</h3>
+                        <p>Experience custom travel suggestions using our proprietary "Taste Graph" built from your preferences.</p>
+                    </div>
+                    <div class="card">
+                        <h3>👥 Collaborative Planning</h3>
+                        <p>Plan together on shared "Voyage Boards" - vote on options and finalize itineraries as a group.</p>
+                    </div>
+                    <div class="card">
+                        <h3>⚡ Live Itinerary Optimization</h3>
+                        <p>Let AI re-optimize your plans instantly for closures, delays, or changes, ensuring uninterrupted experiences.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🗺️ Interactive Navigation</h3>
+                        <p>Navigate seamlessly with our map-based itinerary view integrated with real-time routing tools.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== AI PLANNER SECTION (From Video) ===== -->
+        <section id="planner" class="planner-section">
+            <div class="container">
+                <h2>Your AI Travel Assistant</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">Describe your dream trip and get a complete itinerary with booking links</p>
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <h3>VoyageAI Assistant</h3>
+                        <span class="status-online">Online</span>
+                    </div>
+
+                    <div class="ai-card-body">
+                        <div class="plan-details">
+                            <div class="plan-item">
+                                <strong><i class="fa-solid fa-plane"></i> Flights</strong>
+                                <p>Round-trip flights to Italy available from major airports</p>
+                            </div>
+                            <div class="plan-item">
+                                <strong><i class="fa-solid fa-hotel"></i> Accommodation</strong>
+                                <p>Various accommodation options in Italy to suit your preferences</p>
+                            </div>
+                            <div class="plan-item">
+                                <strong><i class="fa-solid fa-tag"></i> Estimated Budget</strong>
+                                <p>$1,500 - $2,500 per person</p>
+                            </div>
+                        </div>
+
+                        <div class="top-activities">
+                            <h3 style="font-size: 1.3rem;">Top Activities:</h3>
+                            <ul>
+                                <li>City exploration and landmarks</li>
+                                <li>Local market visits</li>
+                                <li>Cultural and historical sites</li>
+                                <li>Dining at recommended restaurants</li>
+                                <li>Scenic viewpoints and photography</li>
+                            </ul>
+                        </div>
+
+                        <div class="action-buttons">
+                            <a href="https://google.com/travel/flights?q=italy" target="_blank" class="btn btn-ai"><i class="fa-solid fa-plane"></i> Book Flights</a>
+                            <a href="https://booking.com/searchresults.html?ss=italy" target="_blank" class="btn btn-ai"><i class="fa-solid fa-hotel"></i> Find Hotels</a>
+                            <a href="https://google.com/maps/place/italy" target="_blank" class="btn btn-ai"><i class="fa-solid fa-map-location-dot"></i> View Itinerary Map</a>
+                            <a href="https://tripadvisor.com/Search?q=italy%20activities" target="_blank" class="btn btn-ai btn-ai-accent"><i class="fa-solid fa-person-walking"></i> Book Activities</a>
+                        </div>
+                    </div>
+
+                    <div class="ai-card-footer">
+                        <button id="save-plan-btn" class="btn btn-save"><i class="fa-solid fa-save"></i> Save This Plan</button>
+                        <p style="font-weight: 600;">Would you like me to adjust anything in this plan?</p>
+                        
+                        <!-- Chat message display area -->
+                        <div id="chat-messages">
+                            <!-- Messages will be added here by JavaScript -->
+                        </div>
+                        
+                        <!-- Chat input form -->
+                        <form id="chat-form" class="chat-input">
+                            <input type="text" id="chat-input-field" placeholder="e.g., plan a 5 day trip..." autocomplete="off">
+                            <button type="submit" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOW TO USE SECTION ===== -->
+        <section id="how-it-works" class="how-to-use">
+            <div class="container">
+                <h2>How to Use Voyage AI</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Create Your Profile</h3>
+                        <p>Sign up in seconds and tell us about your travel style and preferences.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Plan Your Adventure</h3>
+                        <p>Share your destination dreams and let our AI craft your perfect itinerary.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Explore Options</h3>
+                        <p>Get tailored recommendations that match your vibe and budget.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Travel with Confidence</h3>
+                        <p>Experience seamless journeys with real-time AI support at every step.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-header">
+                    <h2>Ready to Transform Your Travel?</h2>
+                    <p>Get in touch with us today and start your AI-powered journey.</p>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">📧</div>
+                            <h3>Email Support</h3>
+                            <p>Drop us a line anytime</p>
+                            <a href="mailto:hello@voyage.ai" class="contact-link">hello@voyage.ai</a>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">💬</div>
+                            <h3>Live Chat</h3>
+                            <p>Chat with our AI assistant</p>
+                            <a href="#planner" class="contact-link">Start Chat</a>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <h3>Call Center</h3>
+                            <p>Mon-Fri, 9AM-6PM EST</p>
+                            <a href="tel:+15551234567" class="contact-link">+1 (555) 123-4567</a>
+                        </div>
+                        <div class="contact-social">
+                            <h3>Let's Connect</h3>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon social-icon-x" title="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+                                <a href="#" class="social-icon social-icon-instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-icon social-icon-threads" title="Threads"><i class="fab fa-threads"></i></a>
+                                <a href="#" class="social-icon social-icon-snapchat" title="Snapchat"><i class="fab fa-snapchat"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-header">
+                                <h3>Send Us a Message</h3>
+                                <p>We'll get back to you within 24 hours</p>
+                            </div>
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="John Doe" />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required placeholder="john@example.com" />
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" required placeholder="Tell us how we can help..."></textarea>
+                            </div>
+                            <button type="submit" class="btn submit-btn">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-logo">
+                    <span>VoyageAI</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+            </div>
+            <p class="copyright">© 2025 Voyage AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to your new script file -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+/* --- Root Variables (from video) --- */
+:root {
+    --primary: #6B5FFD;
+    --accent: #F26C78;
+    --dark: #02010E;
+    --light: #FBFBFF;
+    --secondary: #F2C078;
+    --success: #0FFC90;
+    --warning: #FFC85C;
+    --gradient: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+    --gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+    --shadow: 0 10px 30px 0px rgba(13, 5, 44, 0.1);
+}
+
+/* --- General Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    /* Enables smooth scrolling when clicking "Start Planning Now" */
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- Header / Navigation --- */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: var(--shadow);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+header nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+header nav ul li a {
+    font-weight: 500;
+    color: var(--dark);
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: var(--primary);
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* --- Buttons --- */
+.btn {
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-login {
+    background-color: #f0f0f0;
+    color: var(--dark);
+}
+.btn-login:hover {
+    background-color: #e0e0e0;
+}
+
+.btn-signup {
+    background: var(--gradient);
+    color: #fff;
+}
+.btn-signup:hover {
+    opacity: 0.9;
+    box-shadow: 0 5px 15px rgba(107, 95, 253, 0.4);
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 12px 28px;
+}
+.btn-primary:hover {
+    background-color: #e05a66;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.btn-secondary {
+    background-color: #fff;
+    color: var(--dark);
+    font-size: 1.1rem;
+    padding: 12px 28px;
+    border: 1px solid #ddd;
+}
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+
+/* --- Hero Section --- */
+.hero {
+    /* Use var(--gradient) for the background */
+    background: var(--gradient);
+    color: #fff;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 150px; /* Offset for fixed header */
+    padding-bottom: 50px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* --- AI Planner Section --- */
+.planner-section {
+    padding: 80px 0;
+}
+
+.planner-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.ai-card {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.ai-card-header {
+    background-color: var(--primary);
+    color: #fff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ai-card-header h3 {
+    font-weight: 600;
+}
+
+.status-online {
+    background-color: var(--success);
+    color: var(--dark);
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.ai-card-body {
+    padding: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.plan-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.plan-item strong {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: var(--primary);
+}
+.plan-item strong .fa-solid {
+    margin-right: 8px;
+}
+.plan-item p {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.top-activities {
+    margin-bottom: 25px;
+}
+.top-activities strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+.top-activities ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+.top-activities ul li {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-ai {
+    background-color: #f0f0f0;
+    color: var(--dark);
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.btn-ai:hover {
+    background-color: #e0e0e0;
+}
+.btn-ai .fa-solid {
+    margin-right: 8px;
+}
+.btn-ai-accent {
+    background-color: var(--accent);
+    color: #fff;
+}
+.btn-ai-accent:hover {
+    background-color: #e05a66;
+}
+
+/* --- AI Card Footer (Chat) --- */
+.ai-card-footer {
+    padding: 25px;
+    background-color: #fdfdfd;
+}
+
+.btn-save {
+    background-color: var(--success);
+    color: var(--dark);
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.btn-save .fa-solid {
+    margin-right: 8px;
+}
+
+.ai-card-footer > p {
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+#chat-messages {
+    margin-bottom: 15px;
+}
+
+#chat-messages .user-message {
+    text-align: right;
+    background-color: var(--primary);
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 15px 15px 0 15px;
+    max-width: 70%;
+    margin-left: auto;
+    word-wrap: break-word;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+
+.chat-input button {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 0 20px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.chat-input button:hover {
+    background: #5a4de0;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageAI - Your Personal Travel Assistant</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">VoyageAI</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Plan a Trip</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn btn-login">Log In</a>
+                <a href="#" class="btn btn-signup">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Plan Your Dream Trip with AI</h1>
+                <p>VoyageAI creates personalized travel itineraries with real-time booking links, navigation, and safety alerts – all in one place.</p>
+                <div class="hero-buttons">
+                    <a href="#planner" class="btn btn-primary">Start Planning Now</a>
+                    <a href="#" class="btn btn-secondary">How It Works</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="planner" class="planner-section">
+            <div class="container">
+                <h2>Your AI Travel Assistant</h2>
+                <p class="section-subtitle">Describe your dream trip and get a complete itinerary with booking links</p>
+
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <h3>VoyageAI Assistant</h3>
+                        <span class="status-online">Online</span>
+                    </div>
+
+                    <div class="ai-card-body">
+                        <div class="plan-details">
+                            <div class="plan-item">
+                                <strong><i class="fa-solid fa-plane"></i> Flights</strong>
+                                <p>Round-trip flights to Italy available from major airports</p>
+                            </div>
+                            <div class="plan-item">
+                                <strong><i class="fa-solid fa-hotel"></i> Accommodation</strong>
+                                <p>Various accommodation options in Italy to suit your preferences</p>
+                            </div>
+                            <div class="plan-item">
+                                <strong><i class="fa-solid fa-tag"></i> Estimated Budget</strong>
+                                <p>$1,500 - $2,500 per person</p>
+                            </div>
+                        </div>
+
+                        <div class="top-activities">
+                            <strong>Top Activities:</strong>
+                            <ul>
+                                <li>City exploration and landmarks</li>
+                                <li>Local market visits</li>
+                                <li>Cultural and historical sites</li>
+                                <li>Dining at recommended restaurants</li>
+                                <li>Scenic viewpoints and photography</li>
+                            </ul>
+                        </div>
+
+                        <div class="action-buttons">
+                            <a href="https://google.com/travel/flights?q=italy" target="_blank" class="btn-ai"><i class="fa-solid fa-plane"></i> Book Flights</a>
+                            <a href="https://booking.com/searchresults.html?ss=italy" target="_blank" class="btn-ai"><i class="fa-solid fa-hotel"></i> Find Hotels</a>
+                            <a href="https://google.com/maps/place/italy" target="_blank" class="btn-ai"><i class="fa-solid fa-map-location-dot"></i> View Itinerary Map</a>
+                            <a href="https://tripadvisor.com/Search?q=italy%20activities" target="_blank" class="btn-ai btn-ai-accent"><i class="fa-solid fa-person-walking"></i> Book Activities</a>
+                        </div>
+                    </div>
+
+                    <div class="ai-card-footer">
+                        <button id="save-plan-btn" class="btn-save"><i class="fa-solid fa-save"></i> Save This Plan</button>
+                        <p>Would you like me to adjust anything in this plan or add more details about specific activities?</p>
+                        
+                        <div id="chat-messages">
+                            </div>
+                        
+                        <form id="chat-form" class="chat-input">
+                            <input type="text" id="chat-input-field" placeholder="Describe your dream trip..." autocomplete="off">
+                            <button type="submit"><i class="fa-solid fa-paper-plane"></i> Send</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
